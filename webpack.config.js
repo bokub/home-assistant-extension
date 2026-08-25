@@ -11,6 +11,7 @@ module.exports = (env, argv) => {
   return {
     entry: {
       popup: './src/popup/popup.js',
+      sidebar: './src/sidebar/sidebar.js',
       options: './src/options/options.js',
       background: './src/background.js',
     },
